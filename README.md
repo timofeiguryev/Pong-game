@@ -37,7 +37,8 @@ python paddleball.py
 
 ## Feedback
 
-If you like my game or would like to report a problem with it, you can always let me know in the Discussions. I am always looking for new ideas so tell me if there is something I can improve in the game. 
+If you like my game or would like to report a problem with it, you can always let me know in the [Discussions](https://github.com/timofeiguryev/Pong-game/discussions). I am always looking for new ideas so tell me if there is something I can improve in the game. 
+
 ### Note
 
 This game has been tested and verified to work on **Windows 10**. Compatibility with other operating systems (macOS, Linux, etc.) has not been tested.
